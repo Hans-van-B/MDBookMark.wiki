@@ -13,6 +13,7 @@ explorer [FolderName]
 ***
 ### The MDBookmark window is outside the visual display area
 If the window is outside the display area, for instance after connection to a different display setup, then you can repeatedly click the MDBookmark icon on the task bar. This will reset the window location.
+
 _Please note that when you do this, and another app that has the same function is active, then that app is also repeatedly activated and you will reset the window location of both apps._
 
 ***
