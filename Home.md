@@ -1,6 +1,7 @@
 ## Welcome to the MDBookMark wiki!
 MDBookmark is a small utility that lets you create a bookmark directory (with icons etc) for each virtual desktop that you use.
 It is intended to remind you at what you were doing and quickly go to related locations on disk or on the web.
+![](https://github.com/Hans-van-B/MDBookMark/blob/master/Img/Screenshot_2023-03-02_184106.png?raw=true)
 
 ***
 ### Shortcuts to folders
